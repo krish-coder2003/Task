@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Git Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Git Notes</h1>
+
+    <h2>What is Git</h2>
+    <p>
+        Git is a distributed version control system used to track changes in source code,
+        manage different versions of files, and allow multiple developers to work together
+        on the same project.
+    </p>
+    <p>
+        Git was created by Linus Torvalds and is widely used in modern software development.
+        It works both locally and with remote repositories.
+    </p>
+
+    <h2>Features of Git</h2>
+    <ul>
+        <li>Distributed version control system</li>
+        <li>Tracks complete history of changes</li>
+        <li>Supports branching and merging</li>
+        <li>Fast performance</li>
+        <li>Ensures data integrity</li>
+        <li>Efficient storage</li>
+    </ul>
+
+    <h2>Benefits of Git</h2>
+    <p>
+        Git allows offline work, faster collaboration, easy rollback and recovery,
+        and does not depend on a single central server.
+    </p>
+
+    <h2>Fundamental Elements of Git</h2>
+    <ul>
+        <li>Repository</li>
+        <li>Working Directory</li>
+        <li>Staging Area</li>
+        <li>Commit</li>
+        <li>Branch</li>
+        <li>HEAD</li>
+    </ul>
+
+    <h2>Git Commands</h2>
+
+    <pre>git --version</pre>
+
+    <pre>
+git config --global user.name "Your Name"
+git config --global user.email "your@email.com"
+git config --list
+    </pre>
+
+    <pre>git init</pre>
+
+    <pre>git status</pre>
+
+    <pre>
+git add file.txt
+git add .
+    </pre>
+
+    <pre>git commit -m "Initial commit"</pre>
+
+    <pre>git log</pre>
+
+    <pre>git branch feature-branch</pre>
+
+    <pre>
+git checkout feature-branch
+git switch feature-branch
+    </pre>
+
+    <pre>
+git checkout main
+git merge feature-branch
+    </pre>
+
+    <pre>git remote add origin https://github.com/username/repo.git</pre>
+
+    <pre>git push -u origin main</pre>
+
+    <pre>git pull origin main</pre>
+
+</div>
+
+</body>
+</html>
